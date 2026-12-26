@@ -1,0 +1,224 @@
+{
+  "games": {
+    "curios": "night",
+    "guild": "night",
+    "tavern": "night",
+    "almanac": "paper"
+  },
+  "themes": {
+    "night": {
+      "--ink": "#111919",
+      "--panel": "#192323",
+      "--panel-hi": "#223030",
+      "--line": "#33443f",
+      "--brass": "#e3b55e",
+      "--brass-deep": "#9c7432",
+      "--parch": "#efe5cd",
+      "--muted": "#a2ae9f",
+      "--rose": "#e2725f",
+      "--leaf": "#95cb7e",
+      "--bubble-ink": "#2a2116",
+      "--scrim": "rgba(8,13,13,.6)",
+      "--star-empty": "rgba(239,229,205,.22)",
+      "--sign": "#1f3a32",
+      "--sign-deep": "#16291f",
+      "--chain": "#4a4840",
+      "--scrim-strong": "rgba(9,14,14,.84)",
+      "--v-tint-good": "rgba(149,203,126,.12)",
+      "--v-tint-bad": "rgba(226,114,95,.14)",
+      "--f-display": "\"IM Fell English SC\",\"Iowan Old Style\",\"Palatino Linotype\",Georgia,serif",
+      "--f-body": "\"Alegreya Sans\",\"Gill Sans\",\"Segoe UI\",system-ui,sans-serif"
+    },
+    "paper": {
+      "--ink": "#231a12",
+      "--paper": "#efe5cd",
+      "--paper2": "#e3d6b6",
+      "--line": "#b9a67e",
+      "--dim": "#66563e",
+      "--brass": "#e3b55e",
+      "--night": "#111919",
+      "--red": "#9c2f22",
+      "--green": "#2f5a3c",
+      "--fd": "\"IM Fell English SC\",\"Iowan Old Style\",Georgia,serif",
+      "--ft": "\"IM Fell English\",\"Iowan Old Style\",Georgia,serif",
+      "--fb": "\"Alegreya Sans\",\"Gill Sans\",\"Segoe UI\",system-ui,sans-serif"
+    }
+  },
+  "peoples": {
+    "knight": {
+      "label": "Knight",
+      "plural": "Knights",
+      "names": ["Ser Aldric", "Dame Brisa", "Ser Oswin", "Dame Ilka", "Ser Tobin", "Dame Orla", "Ser Wick", "Dame Hesper"],
+      "body": "#8a96a0",
+      "trim": "#7a2632",
+      "skin": "#e8b996",
+      "hat": "helm",
+      "scale": 1.0
+    },
+    "mage": {
+      "label": "Mage",
+      "plural": "Mages",
+      "names": ["Velloran", "Ysolde", "Old Marrow", "Quill", "Sabeth", "Tansy Vell", "Orrin Pale", "Mistress Ide"],
+      "body": "#4b3a78",
+      "trim": "#d8b25a",
+      "skin": "#f0cfa8",
+      "hat": "cone",
+      "scale": 1.0
+    },
+    "ranger": {
+      "label": "Ranger",
+      "plural": "Rangers",
+      "names": ["Fenn", "Kesh", "Lark", "Rowan", "Wil Ashby", "Sorrel", "Jory", "Hazel Tarn"],
+      "body": "#456a3e",
+      "trim": "#7a5432",
+      "skin": "#c99a72",
+      "hat": "hood",
+      "scale": 1.0
+    },
+    "farmer": {
+      "label": "Farmer",
+      "plural": "Farmers",
+      "names": ["Goodwife Nell", "Tam", "Petra", "Hob", "Old Bess", "Wat", "Marjoram Pye", "Young Clem"],
+      "body": "#9a7b4f",
+      "trim": "#5b4a33",
+      "skin": "#e2a982",
+      "hat": "straw",
+      "scale": 1.0
+    },
+    "noble": {
+      "label": "Noble",
+      "plural": "Nobles",
+      "names": ["Lady Corvane", "Lord Pim", "Lady Wisteria", "Lord Averil", "The Dowager Finch", "Lady Isaura"],
+      "body": "#7a2236",
+      "trim": "#e0b25a",
+      "skin": "#f3d6bd",
+      "hat": "crown",
+      "scale": 1.0
+    },
+    "dwarf": {
+      "label": "Dwarf",
+      "plural": "Dwarves",
+      "names": ["Brann", "Hilda Stonebrow", "Durgo", "Magda Flint", "Torvi", "Old Gann", "Brea Coalhand"],
+      "body": "#6b4a2e",
+      "trim": "#8d99a3",
+      "skin": "#d99b7a",
+      "hat": "dwarf",
+      "scale": 0.82
+    },
+    "goblin": {
+      "label": "Goblin",
+      "plural": "Goblins",
+      "names": ["Snikt", "Grizzle", "Mother Nib", "Pock", "Mudge", "Little Ratch", "Uncle Spoon"],
+      "body": "#5a4a3a",
+      "trim": "#9b3b2f",
+      "skin": "#7fae4a",
+      "hat": "goblin",
+      "scale": 0.72
+    }
+  },
+  "keeper": {
+    "body": "#2f5a4c",
+    "trim": "#c89b4a",
+    "skin": "#e6b48f",
+    "hat": "keeper"
+  },
+  "regulars": {
+    "petra": {
+      "name": "Petra",
+      "people": "farmer",
+      "loves": "merry",
+      "hates": "eerie",
+      "scarf": "#d8493a"
+    },
+    "tam": {
+      "name": "Tam",
+      "people": "farmer",
+      "loves": "tender",
+      "hates": "bold",
+      "scarf": "#4f8fb5"
+    },
+    "corvane": {
+      "name": "Lady Corvane",
+      "people": "noble",
+      "loves": "tender",
+      "hates": "bold",
+      "scarf": "#f1ead8"
+    },
+    "brann": {
+      "name": "Brann",
+      "people": "dwarf",
+      "loves": "bold",
+      "hates": "tender",
+      "scarf": "#e3b55e"
+    },
+    "hilda": {
+      "name": "Hilda Stonebrow",
+      "people": "dwarf",
+      "loves": "eerie",
+      "hates": "merry",
+      "scarf": "#8c6bc4"
+    },
+    "brisa": {
+      "name": "Dame Brisa",
+      "people": "knight",
+      "loves": "bold",
+      "hates": "merry",
+      "scarf": "#2f7d6b"
+    },
+    "snikt": {
+      "name": "Snikt",
+      "people": "goblin",
+      "loves": "merry",
+      "hates": "tender",
+      "scarf": "#f08a3c"
+    },
+    "marrow": {
+      "name": "Old Marrow",
+      "people": "mage",
+      "loves": "eerie",
+      "hates": "merry",
+      "scarf": "#9aa7a0"
+    },
+    "fenn": {
+      "name": "Fenn",
+      "people": "ranger",
+      "loves": "tender",
+      "hates": "merry",
+      "scarf": "#c94f7c"
+    }
+  },
+  "items": {
+    "potion": "Healing Draught",
+    "elixir": "Mana Elixir",
+    "shield": "Oak Buckler",
+    "sword": "Iron Longsword",
+    "bow": "Yew Bow",
+    "scroll": "Scroll of Fire",
+    "helm": "Dwarven Helm",
+    "gem": "Moonstone"
+  },
+  "places": {
+    "town": "Hollowmere",
+    "greywood": "Greywood",
+    "ashpeaks": "Ashpeaks",
+    "lowlands": "Lowland farms",
+    "coast": "Saltreach",
+    "larkspur": "Larkspur",
+    "collegium": "Old Collegium",
+    "barrow": "Barrowdeep"
+  },
+  "icon_ground": {
+    "curios": "#1f3a32",
+    "guild": "#e3b55e",
+    "tavern": "#a63f34",
+    "almanac": "#2b4a63"
+  },
+  "manifest_colour": "#111919",
+  "three": "r128",
+  "known": {
+    "tavern token --muted": "OPEN.md 7",
+    "tavern token --scrim": "OPEN.md 7",
+    "tavern dwarf scale": "OPEN.md 8",
+    "tavern goblin scale": "OPEN.md 8"
+  }
+}
