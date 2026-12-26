@@ -30,7 +30,7 @@ They have a face, a lasting taste in music and a secret. The secret is canon; wh
 | **Dame Brisa**, knight, she | Beat Ser Oswin, and will bring it up | He dropped his guard for her. |
 | **Snikt**, goblin, he | Tells fortunes, never once right | Wrong on purpose. He told the truth once, about the flood. |
 | **Old Marrow**, mage, he | Kept the almanac for forty years | Still writes the year to come, and burns it. He never lies (A). |
-| **Fenn**, ranger, he | The Adventurers' Guild's most eager guide | Gets lost. |
+| **Fenn**, ranger, he | The Adventurers' Guild's most eager guide | Gets lost. He reads weather and animals well, which is why his signs are usually right (A), and maps badly. |
 
 Two pairs carry weight: **Marrow and Snikt** (the one nobody forgave and the one nobody believed), and **Brisa and Oswin**.
 

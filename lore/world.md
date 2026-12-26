@@ -31,6 +31,7 @@ These are drawn from what the four games have in common.
 
 ## Powers
 
+- **The throne is empty.** There was a king above the Duke, and there is none now. See "The empty throne".
 - **The Duke** raises levies, counts carts and quarrels with **the border lords** (C, G, A). He has a daughter who writes to someone on the other side (A).
 - **The Merchants' Guild** holds Aunt Wren's debt and collects a tithe every seventh night (C).
 - **The Adventurers' Guild** sends parties out on contracts (G).
@@ -79,6 +80,15 @@ Outside this page, nobody says it outright. The games may only let the two stori
 Ambiguous on purpose. It sits exams, has a Dean and takes pupils (C, T), and may open a school in Hollowmere (A). Yet nobody has worked in its library for ninety years, one candidate has been sitting the final examination all that time, and the night porter died this spring and still minds the gate (G).
 
 Whether it is alive, dead, moved or two places at once is never explained. A game may add to either side. No text may settle it, and nobody in the world finds it strange enough to ask.
+
+## The empty throne
+
+The realm had a king. He is dead, and nobody has claimed the title or the crown since. The Duke is the highest power the games show.
+
+- A knight who swore to guard the king was asked for with his last breath (T).
+- The crown is glass. The gold was sold to keep the valley from the cold, and only a noble's secret says so (T). Whoever claims it will find out.
+
+Not decided, so do not state: who he was, how long ago he died, whether he left an heir, and why nobody has claimed the crown. The barrow king is someone else, with a crown of his own (G). The dwarves' "king's great axe" (T) may belong to a king of theirs.
 
 ## Echoes to keep
 
