@@ -4,7 +4,6 @@ Places where the games disagree or leave something undecided. When one is settle
 
 ## Story
 
-3. **Should the other regulars have a fixed temperament in Guild?** Marrow, Corvane and Snikt are no longer for hire (see `lore/people.md`), but Petra, Brann and Hilda still turn up with a random one.
 4. **Is Fenn reliable?** Almanac calls him "usually right"; in Tavern he is always lost.
    *Suggestion:* keep both. He reads weather and animals well, and maps badly.
 5. **Is there a king above ground?** The Duke seems to be the highest power, but Tavern's secrets mention a king who died and a glass crown.

@@ -75,6 +75,12 @@ def compare(game, folder):
         elif (kind, '#' + scarf.lower()) != (regulars[name]['people'], regulars[name]['scarf']):
             yield f'{game} regular {name}', 'people or scarf differs from canon'
 
+    if game == 'guild':
+        block = re.search(r'const REGULARS = \{([^}]*)\}', html)
+        found = dict(re.findall(r"'([^']+)':'(\w+)'", block[1])) if block else {}
+        if found != {r['name']: r['temperament'] for r in CANON['regulars'].values() if 'temperament' in r}:
+            yield 'guild temperaments', f'{found or "none set"}, canon differs'
+
     for label, table in (('item', 'items'), ('place', 'places')):
         field = 'base' if label == 'item' else 'road'
         for key, name in re.findall(r"^\s*(\w+):\{name:'([^']+)', " + field + ':', html, re.M):

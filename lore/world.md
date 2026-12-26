@@ -13,7 +13,8 @@ These are drawn from what the four games have in common.
 3. **The dead are polite.** They want to be counted, paid or listened to.
 4. **Stakes are domestic.** Even war is told through breakfast.
 5. **Belief and talk change things.** Rumours move prices (C), songs change lives (T), predictions bring themselves about or prevent themselves (A).
-6. **Kindness often involves a lie, and somebody pays for it.**
+6. **Every piece of news has a teller.** In a new game no rumour is anonymous: somebody brings it, and tellers differ in how often they are right. The Almanac works this way; the rumours in today's Curios came first and have no author.
+7. **Kindness often involves a lie, and somebody pays for it.**
 
 ## Places
 

@@ -125,6 +125,7 @@
   "regulars": {
     "petra": {
       "name": "Petra",
+      "temperament": "eager",
       "people": "farmer",
       "loves": "merry",
       "hates": "eerie",
@@ -132,6 +133,7 @@
     },
     "tam": {
       "name": "Tam",
+      "temperament": "steady",
       "people": "farmer",
       "loves": "tender",
       "hates": "bold",
@@ -146,6 +148,7 @@
     },
     "brann": {
       "name": "Brann",
+      "temperament": "tight",
       "people": "dwarf",
       "loves": "bold",
       "hates": "tender",
@@ -153,6 +156,7 @@
     },
     "hilda": {
       "name": "Hilda Stonebrow",
+      "temperament": "proud",
       "people": "dwarf",
       "loves": "eerie",
       "hates": "merry",
@@ -160,6 +164,7 @@
     },
     "brisa": {
       "name": "Dame Brisa",
+      "temperament": "proud",
       "people": "knight",
       "loves": "bold",
       "hates": "merry",
@@ -181,6 +186,7 @@
     },
     "fenn": {
       "name": "Fenn",
+      "temperament": "eager",
       "people": "ranger",
       "loves": "tender",
       "hates": "merry",
@@ -221,5 +227,7 @@
     "tavern dwarf scale": {"value": 0.86, "why": "scene with tables"},
     "tavern goblin scale": {"value": 0.78, "why": "scene with tables"}
   },
-  "known": {}
+  "known": {
+    "guild temperaments": "decided; the Guild version is waiting for approval"
+  }
 }

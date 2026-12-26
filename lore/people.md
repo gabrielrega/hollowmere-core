@@ -36,6 +36,19 @@ Two pairs carry weight: **Marrow and Snikt** (the one nobody forgave and the one
 
 **Marrow, Corvane and Snikt are not for hire** in Guild. They have lives of their own in the village. They may still appear in its texts.
 
+**No regular is ever lost for good.** They may go missing, come back hurt and need time to recover, but they come back. Other adventurers can be lost.
+
+**Each has one temperament**, the same in every game that uses temperaments:
+
+| Temperament | Who |
+| --- | --- |
+| Eager | Fenn, Petra |
+| Steady | Tam |
+| Tight-fisted | Brann |
+| Proud | Dame Brisa, Hilda Stonebrow |
+
+Marrow, Corvane and Snikt have none yet, because no game needs it.
+
 ## Others with a story
 
 - **Aunt Wren.** See `world.md`. Neat hand, good boots, dusts everything, signs "W.".
