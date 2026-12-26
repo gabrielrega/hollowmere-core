@@ -9,10 +9,3 @@ Places where the games disagree or leave something undecided. When one is settle
    *Suggestion:* keep both. He reads weather and animals well, and maps badly.
 5. **Is there a king above ground?** The Duke seems to be the highest power, but Tavern's secrets mention a king who died and a glass crown.
 6. **When does each game happen?** Larkspur's smithy burns in Curios and is rebuilt in Guild. The hints of Aunt Wren in Tavern and Almanac read as if she is still below, so before Guild's last descent, but neither game says so.
-
-## Style
-
-7. **Muted text and overlay.** Tavern uses a lighter `--muted` (`#a9b5a6`) and a heavier `--scrim` (.72) than Curios and Guild.
-   *Suggestion:* take the Tavern's muted everywhere; it reads better on the dark panel.
-8. **Size of the small folk.** Goblins and dwarves are a little bigger in Tavern (.78 and .86) than elsewhere (.72 and .82).
-   *Suggestion:* leave it. It is a seated room seen closer.

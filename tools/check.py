@@ -9,6 +9,13 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 CANON = json.loads((HERE / 'canon.json').read_text(encoding='utf-8'))
+
+
+def want(key, default):
+    """What canon asks of this game: its own variant if it has one, else the shared value."""
+    return CANON['variants'].get(key, {}).get('value', default)
+
+
 squash = lambda s: re.sub(r'\s+', '', s).lower()
 
 
@@ -26,8 +33,9 @@ def compare(game, folder):
     if not found:
         yield f'{game} tokens', 'no :root block found'
     for name, value in found.items():
-        if name in theme and squash(value) != squash(theme[name]):
-            yield f'{game} token {name}', f'{value.strip()}, canon {theme[name]}'
+        key = f'{game} token {name}'
+        if name in theme and squash(value) != squash(want(key, theme[name])):
+            yield key, f'{value.strip()}, canon {want(key, theme[name])}'
 
     owner = {n: k for k, p in CANON['peoples'].items() for n in p['names']}
     seen = 0
@@ -54,8 +62,9 @@ def compare(game, folder):
             yield f'{game} {kind} hat', f'{hat[1]}, canon {people["hat"]}'
         scale = re.search(r'scale:([\d.]+)', rest)
         size = float(scale[1]) if scale else 1.0
-        if size != people['scale']:
-            yield f'{game} {kind} scale', f'{size}, canon {people["scale"]}'
+        key = f'{game} {kind} scale'
+        if size != want(key, people['scale']):
+            yield key, f'{size}, canon {want(key, people["scale"])}'
     if game != 'almanac' and seen != len(CANON['peoples']):
         yield f'{game} peoples', f'read {seen} of {len(CANON["peoples"])}; has ARCH changed shape?'
 

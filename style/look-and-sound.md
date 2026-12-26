@@ -8,6 +8,10 @@ Dark green-black panels, parchment text, brass for anything worth touching. Rose
 
 The **night** theme (Curios, Guild, Tavern) is the default. The **paper** theme (Almanac) is for a game that takes place on a page: ink on parchment, one red. A game may add up to four colours of its own if they carry meaning, as the Tavern's four feelings do.
 
+**Muted text** is `#a9b5a6` in every night game. It began as the Tavern's; Curios and Guild had a darker `#a2ae9f`. The lighter one won because it reads slightly better on the panel (contrast 7.5 to 1 against 7.0) and one colour is simpler than two.
+
+**The scrim** behind an overlay depends on blur: 60% dark where the scene behind is blurred (Curios, Guild), 72% where it is not (Tavern). Without blur, a lighter scrim lets the scene compete with the text.
+
 ## Type
 
 - **IM Fell English SC** for signs, titles and prices
@@ -21,6 +25,7 @@ The **night** theme (Curios, Guild, Tavern) is the default. The **paper** theme 
 - One small stage seen from above, like a doll's house: field of view 34, azimuth 0.6, elevation 0.66. The Almanac uses 30.
 - Light tells the hour: warm lamps against a cool sky.
 - People come from `makeCharacter`, the same function in all four games. A people is known by its **hat** first and its colours second. Regulars add a scarf in their own colour.
+- **Small folk have two sizes.** Goblins are 0.72 and dwarves 0.82 of a person. In a scene with tables they are 0.78 and 0.86, because the furniture hides more of them. That reason is inferred from the scene; the Tavern's code does not state it.
 
 ## Interface
 

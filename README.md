@@ -33,7 +33,7 @@ Each game is one page that runs on its own, so games **copy** from here and neve
 python3 tools/check.py ..
 ```
 
-It needs only Python 3. It fails on a new difference and lists the ones already recorded under `known` in `canon.json`. It compares names, colours and tokens; it cannot judge story or tone.
+It needs only Python 3. It fails on a new difference and lists the ones recorded under `known` in `canon.json`, which wait for a decision. A difference that is meant to stay goes under `variants`, with its reason. It compares names, colours and tokens; it cannot judge story or tone.
 
 ## License
 

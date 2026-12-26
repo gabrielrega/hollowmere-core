@@ -14,7 +14,7 @@
       "--brass": "#e3b55e",
       "--brass-deep": "#9c7432",
       "--parch": "#efe5cd",
-      "--muted": "#a2ae9f",
+      "--muted": "#a9b5a6",
       "--rose": "#e2725f",
       "--leaf": "#95cb7e",
       "--bubble-ink": "#2a2116",
@@ -216,10 +216,10 @@
   },
   "manifest_colour": "#111919",
   "three": "r128",
-  "known": {
-    "tavern token --muted": "OPEN.md 7",
-    "tavern token --scrim": "OPEN.md 7",
-    "tavern dwarf scale": "OPEN.md 8",
-    "tavern goblin scale": "OPEN.md 8"
-  }
+  "variants": {
+    "tavern token --scrim": {"value": "rgba(8,13,13,.72)", "why": "no blur behind its overlays, so the scrim is heavier"},
+    "tavern dwarf scale": {"value": 0.86, "why": "scene with tables"},
+    "tavern goblin scale": {"value": 0.78, "why": "scene with tables"}
+  },
+  "known": {}
 }
