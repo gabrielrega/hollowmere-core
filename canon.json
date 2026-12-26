@@ -227,7 +227,5 @@
     "tavern dwarf scale": {"value": 0.86, "why": "scene with tables"},
     "tavern goblin scale": {"value": 0.78, "why": "scene with tables"}
   },
-  "known": {
-    "guild temperaments": "decided; the Guild version is waiting for approval"
-  }
+  "known": {}
 }
