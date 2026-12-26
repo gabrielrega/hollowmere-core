@@ -39,6 +39,8 @@ def compare(game, folder):
         seen += 1
         people = CANON['peoples'][kind]
         for name in re.findall(r"'([^']+)'", names):
+            if game == 'guild' and name in CANON['not_for_hire']:
+                yield f'guild hires {name}', 'canon says not for hire'
             if name not in owner:
                 yield f'{game} name {name}', f'new {kind}, not in canon'
             elif owner[name] != kind:

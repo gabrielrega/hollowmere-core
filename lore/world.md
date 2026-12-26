@@ -43,7 +43,7 @@ Always write "Merchants' Guild" or "Adventurers' Guild" the first time in any te
 Roughly in order; the games do not date 2 to 5 against each other:
 
 1. Ninety years ago, the Old Collegium was left with its lights on (G).
-2. Thirty years ago or so, a knight killed the Ashpeak wyrm with a sword Hilda Stonebrow had made from toasting forks (T).
+2. Thirty years ago or so, the Ashpeak wyrm was "slain" with a sword Hilda Stonebrow had made from toasting forks (T). It was not. See "The dragon".
 3. For forty years Old Marrow kept the almanac (A, T).
 4. **The flood.** Marrow knew more than a week before, and nailed it to the door. Snikt, who is always wrong on purpose, told it straight once, and nobody came. The village has not forgiven the first or believed the second (A, T).
 5. The raid at the ford. Tam is its hero. He hid (T).
@@ -64,6 +64,14 @@ Traces of her in the other games:
 - her chalk notes, always signed "W." (G)
 
 Outside Guild, hint at this and never state it. The other games read best as happening while she is still below (OPEN.md, 6).
+
+## The dragon
+
+There is one dragon in the Ashpeaks, and it is the wyrm everybody believes dead.
+
+Two knights went up. One swung Hilda's sword, took the credit, and has since died (T). The other let the dragon go when it wept, and still wears its scale in secret (T, a knight's secret). Hilda does not know. The dragon was seen again over the Ashpeaks (C), is awake, and has asked for someone who can read (G).
+
+Outside this page, nobody says it outright. The games may only let the two stories sit side by side.
 
 ## Echoes to keep
 

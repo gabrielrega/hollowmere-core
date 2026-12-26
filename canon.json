@@ -187,6 +187,7 @@
       "scarf": "#c94f7c"
     }
   },
+  "not_for_hire": ["Old Marrow", "Lady Corvane", "Snikt"],
   "items": {
     "potion": "Healing Draught",
     "elixir": "Mana Elixir",
@@ -216,6 +217,9 @@
   "manifest_colour": "#111919",
   "three": "r128",
   "known": {
+    "guild hires Old Marrow": "decided; the Guild version is waiting for approval",
+    "guild hires Lady Corvane": "decided; the Guild version is waiting for approval",
+    "guild hires Snikt": "decided; the Guild version is waiting for approval",
     "tavern token --muted": "OPEN.md 7",
     "tavern token --scrim": "OPEN.md 7",
     "tavern dwarf scale": "OPEN.md 8",

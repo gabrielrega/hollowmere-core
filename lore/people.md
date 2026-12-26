@@ -26,13 +26,15 @@ They have a face, a lasting taste in music and a secret. The secret is canon; wh
 | **Tam**, farmer, he | The hero of the ford; never talks about it | He hid. |
 | **Lady Corvane**, noble, she | Travels with a retinue of twelve | There is no money. The footmen are actors from Larkspur. |
 | **Brann**, dwarf, he | Has opened nine mines | Afraid of the dark. |
-| **Hilda Stonebrow**, dwarf, she | Forged the sword that killed the Ashpeak wyrm | It was toasting forks. |
+| **Hilda Stonebrow**, dwarf, she | Forged the sword that killed the Ashpeak wyrm | It was toasting forks. She does not know that the wyrm lived. |
 | **Dame Brisa**, knight, she | Beat Ser Oswin, and will bring it up | He dropped his guard for her. |
 | **Snikt**, goblin, he | Tells fortunes, never once right | Wrong on purpose. He told the truth once, about the flood. |
 | **Old Marrow**, mage, he | Kept the almanac for forty years | Still writes the year to come, and burns it. He never lies (A). |
 | **Fenn**, ranger, he | The Adventurers' Guild's most eager guide | Gets lost. |
 
 Two pairs carry weight: **Marrow and Snikt** (the one nobody forgave and the one nobody believed), and **Brisa and Oswin**.
+
+**Marrow, Corvane and Snikt are not for hire** in Guild. They have lives of their own in the village. They may still appear in its texts.
 
 ## Others with a story
 

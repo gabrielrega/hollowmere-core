@@ -1,15 +1,12 @@
 # Open questions
 
-Places where the games disagree or leave something undecided. When one is settled, move the answer to `lore/` or `style/` and delete it here.
+Places where the games disagree or leave something undecided. When one is settled, move the answer to `lore/` or `style/` and delete it here. Numbers are kept, so a gap is a settled question.
 
 ## Story
 
 1. **Is the Collegium alive?** In Curios it sits exams this week, in Tavern it has a Dean and pupils, and in Almanac it may open a school. In Guild nobody has worked in its library for ninety years, yet its night porter died this spring.
    *Suggestion:* the Collegium moved out ninety years ago and is still active elsewhere. The Old Collegium is the empty building, and it goes on holding exams by itself.
-2. **How many dragons?** Hilda's sword killed the Ashpeak wyrm. A dragon is seen over the Ashpeaks in Curios and is awake in Guild. In Tavern a knight says he let a weeping dragon go.
-   *Suggestion:* the knight with Hilda's sword is the one who let it go. The wyrm was never killed, and she does not know.
-3. **Can a regular be anybody's hired hero?** Guild deals names at random with a random temperament, so an eager Old Marrow or Lady Corvane may turn up for hire, against their lives in Tavern and Almanac. Fenn, Tam and Brisa begin there and fit.
-   *Suggestion:* take Marrow, Corvane and Snikt out of Guild's hiring list, and fix the temperament of the other regulars.
+3. **Should the other regulars have a fixed temperament in Guild?** Marrow, Corvane and Snikt are no longer for hire (see `lore/people.md`), but Petra, Brann and Hilda still turn up with a random one.
 4. **Is Fenn reliable?** Almanac calls him "usually right"; in Tavern he is always lost.
    *Suggestion:* keep both. He reads weather and animals well, and maps badly.
 5. **Is there a king above ground?** The Duke seems to be the highest power, but Tavern's secrets mention a king who died and a glass crown.
