@@ -25,7 +25,7 @@ These are drawn from what the four games have in common.
 | **The lowland farms** | Flat, wet, full of cows with opinions. Hob's Mill, Nether Pye. Fever starts here (C, G, A). |
 | **Saltreach** | The coast. Gulls, smugglers, a lighthouse without a keeper, the wreck of the *Patient Anne* (G). |
 | **Larkspur** | The market town and Hollowmere's rival. A mayor, a troupe of players, a smithy that burned down (C) and was rebuilt (G). |
-| **The Old Collegium** | The mages' old seat: riddling doors, staircases that negotiate (G). See OPEN.md, 1. |
+| **The Old Collegium** | The mages' old seat: riddling doors, staircases that negotiate (G). See "The Collegium". |
 | **The Barrowdeep** | Barrows, stairs, and under them a market of the dead. Warmer the lower you go, and it smells faintly of soap (G). |
 
 ## Powers
@@ -42,7 +42,7 @@ Always write "Merchants' Guild" or "Adventurers' Guild" the first time in any te
 
 Roughly in order; the games do not date 2 to 5 against each other:
 
-1. Ninety years ago, the Old Collegium was left with its lights on (G).
+1. Ninety years ago, people stopped working in the Old Collegium's library. The lights are still on (G).
 2. Thirty years ago or so, the Ashpeak wyrm was "slain" with a sword Hilda Stonebrow had made from toasting forks (T). It was not. See "The dragon".
 3. For forty years Old Marrow kept the almanac (A, T).
 4. **The flood.** Marrow knew more than a week before, and nailed it to the door. Snikt, who is always wrong on purpose, told it straight once, and nobody came. The village has not forgiven the first or believed the second (A, T).
@@ -72,6 +72,12 @@ There is one dragon in the Ashpeaks, and it is the wyrm everybody believes dead.
 Two knights went up. One swung Hilda's sword, took the credit, and has since died (T). The other let the dragon go when it wept, and still wears its scale in secret (T, a knight's secret). Hilda does not know. The dragon was seen again over the Ashpeaks (C), is awake, and has asked for someone who can read (G).
 
 Outside this page, nobody says it outright. The games may only let the two stories sit side by side.
+
+## The Collegium
+
+Ambiguous on purpose. It sits exams, has a Dean and takes pupils (C, T), and may open a school in Hollowmere (A). Yet nobody has worked in its library for ninety years, one candidate has been sitting the final examination all that time, and the night porter died this spring and still minds the gate (G).
+
+Whether it is alive, dead, moved or two places at once is never explained. A game may add to either side. No text may settle it, and nobody in the world finds it strange enough to ask.
 
 ## Echoes to keep
 

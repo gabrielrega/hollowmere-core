@@ -4,8 +4,6 @@ Places where the games disagree or leave something undecided. When one is settle
 
 ## Story
 
-1. **Is the Collegium alive?** In Curios it sits exams this week, in Tavern it has a Dean and pupils, and in Almanac it may open a school. In Guild nobody has worked in its library for ninety years, yet its night porter died this spring.
-   *Suggestion:* the Collegium moved out ninety years ago and is still active elsewhere. The Old Collegium is the empty building, and it goes on holding exams by itself.
 3. **Should the other regulars have a fixed temperament in Guild?** Marrow, Corvane and Snikt are no longer for hire (see `lore/people.md`), but Petra, Brann and Hilda still turn up with a random one.
 4. **Is Fenn reliable?** Almanac calls him "usually right"; in Tavern he is always lost.
    *Suggestion:* keep both. He reads weather and animals well, and maps badly.
